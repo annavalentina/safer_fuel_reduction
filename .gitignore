@@ -1,0 +1,39 @@
+# Deployment
+*.[yY][aA][mM][lL]
+*.[yY][mM][lL]
+*[Dd][Oo][Cc][Kk][Ee][Rr][Ff][Ii][Ll][Ee]*
+build.docker.sh
+
+# Local configuration and credentials
+*.properties
+*.properties.*
+!fuel.properties.example
+.env*
+.aws/
+*.pem
+*.key
+
+# Generated outputs and local data
+models/
+fuel_results/
+fuel_model/
+fuel_profile/
+*.joblib
+*.pkl
+*.csv
+*.parquet
+*.sql
+*.log
+
+# Development tools
+.idea/
+.vscode/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.agents/
+.codex/
+/git-export/
+Dockerfile
+build.docker.sh

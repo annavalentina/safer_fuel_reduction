@@ -1,0 +1,9 @@
+httpx
+joblib
+numpy
+pandas
+pydantic>=2,<3
+PyMySQL
+scikit-learn
+SQLAlchemy
+xgboost

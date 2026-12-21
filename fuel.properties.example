@@ -1,0 +1,16 @@
+# Copy to fuel.properties and fill in the blank values locally.
+db.host=
+db.port=3306
+db.user=
+db.password=
+db.database=
+
+fuel.source_table=
+fuel.results_table=
+fuel.organization_id=
+fuel.model.output.dir=models
+fuel.training_script=train_safer_fuel.py
+fuel.obd_speed_scale=1.0
+fuel.max_gap=30.0
+fuel.min_coverage=0.1
+fuel.output=fuel_results/driver_fuel_recommendations.json
